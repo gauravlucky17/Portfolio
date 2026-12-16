@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gaurav Kumar – Full-Stack .NET Engineer</title>
-<meta name="claude:search" content="Interactive portfolio for Gaurav Kumar, a full-stack .NET software engineer in Delhi. Visitors query a mock API console for his profile, skills, projects and experience, drag a career slider, and pick technologies to highlight matching projects. Deep plum and teal palette with amber highlights; light and dark modes. Similar to a developer portfolio or résumé site.">
+<meta  content="Interactive portfolio for Gaurav Kumar, a full-stack .NET software engineer in Delhi. Visitors query a mock API console for his profile, skills, projects and experience, drag a career slider, and pick technologies to highlight matching projects. Deep plum and teal palette with amber highlights; light and dark modes. Similar to a developer portfolio or résumé site.">
 <meta name="description" content="Gaurav Kumar is a full-stack .NET software engineer in Delhi with 4+ years of experience in C#, ASP.NET Core, Web API and SQL Server. See his projects and get in touch.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://YOUR-USERNAME.github.io/">
@@ -163,8 +163,8 @@ footer{border-top:1px solid var(--line);padding:20px 0 30px;color:var(--muted);f
     <div class="grid">
       <article class="card"><h3>MCA</h3><p>Sharda University, Greater Noida · 2017 – 2019</p><div class="grade">8.3 CGPA</div></article>
       <article class="card"><h3>BCA</h3><p>CCS University, Meerut · 2014 – 2017</p><div class="grade">70%</div></article>
-      <article class="card"><h3>Class 12</h3><p>UP Board</p><div class="grade">62%</div></article>
-      <article class="card"><h3>Class 10</h3><p>CBSE</p><div class="grade">8.4 CGPA</div></article>
+      <article class="card"><h3>Class 12</h3><p>UP Board . 2011 - 2014</p><div class="grade">62%</div></article>
+      <article class="card"><h3>Class 10</h3><p>CBSE Board . 2009 - 2011</p><div class="grade">8.4 CGPA</div></article>
     </div>
   </section>
 
@@ -215,7 +215,8 @@ show('/profile');
 var ST=[
  {d:'Dec 2022',w:'Dec 2022 – Feb 2023',r:'Developer Intern · V2Infotech Technologies, Noida',p:['Built the Eats Hub ordering app with ASP.NET.','Implemented registration, validation, and a super-admin area.','Worked on menu, profile, and order management.'],t:['ASP.NET','SQL Server']},
  {d:'Mar 2023',w:'Mar 2023 – May 2024',r:'Software Developer · V2Infotech Technologies, Noida',p:['Built and maintained .NET web apps with cross-functional teams.','Developed Eats Hub with login, orders, and menu management.','Added validation and database-backed workflows.'],t:['ASP.NET MVC','Web API','SQL Server']},
- {d:'May 2024',w:'May 2024 – now',r:'Software Developer · Lakshmikumaran & Sridharan, New Delhi',p:['Build intranet apps and internal Web APIs used across departments.','Created data-extraction apps for the IPR team and an event management app.','Turn HR, IT, and business needs into technical solutions.','Optimize SQL Server queries, test, and fix defects.'],t:['ASP.NET Core','Web API','SQL Server','Entity Framework']}
+ {d:'May 2024',w:'May 2024 – now',r:'Software Developer · Lakshmikumaran & Sridharan, New Delhi',p:[' Developed and maintained enterprise-level web applications using C#, ASP.NET, ASP.NET Core, and SQL Server to support internal business operations and workflows','Designed and developed RESTful Web APIs using ASP.NET Core for internal applications, including Headnote storage solutions and backend service integrations.
+','Build intranet apps and internal Web APIs used across departments.','Created data-extraction apps for the IPR team and an event management app.','Turn HR, IT, and business needs into technical solutions.','Optimize SQL Server queries, test, and fix defects.'],t:['ASP.NET Core','Web API','SQL Server','Entity Framework']}
 ];
 var rng=$('rng'),ticks=$('ticks');
 ST.forEach(function(s,i){var b=document.createElement('button');b.className='tick';b.type='button';b.textContent=s.d;b.onclick=function(){rng.value=i;go(i)};ticks.appendChild(b)});
