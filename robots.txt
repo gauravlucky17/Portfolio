@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gauravlucky17.github.io/Portfolio/sitemap.xml
